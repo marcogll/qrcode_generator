@@ -1,0 +1,19 @@
+[package]
+name = "qrstyle-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "qrstyle-gui"
+path = "src/main.rs"
+
+[dependencies]
+qrstyle-core = { path = "../qrstyle-core" }
+gpui = { version = "0.2.2", features = ["runtime_shaders"] }
+gpui-component = "0.5.0"
+rfd = "0.15"
+async-channel = "2"
+anyhow = "1"
+serde_json = { workspace = true }
+dirs = "6"
