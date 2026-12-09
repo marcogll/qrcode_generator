@@ -32,6 +32,15 @@
 </p>
 
 <p align="center">
+  <a href="../../releases/latest">
+    <img src="https://img.shields.io/badge/Descargar_para_macOS-.dmg-2ea44f?style=for-the-badge&logo=apple&logoColor=white" alt="Descargar QR Style para macOS">
+  </a>
+  <a href="../../releases/latest">
+    <img src="https://img.shields.io/github/v/release/marcogll/qrcode_generator?style=for-the-badge&label=release" alt="Última release">
+  </a>
+</p>
+
+<p align="center">
   <a href="#características">Características</a> ·
   <a href="#instalación">Instalación</a> ·
   <a href="#uso-rápido">Uso</a> ·
@@ -61,7 +70,7 @@
 
 ### Descargar la app
 
-Descarga el `.dmg` más reciente desde [Releases](../../releases/latest), ábrelo y arrastra **QR Style** a la carpeta Aplicaciones.
+Descarga el `.dmg` más reciente desde [Releases](../../releases/latest) — enlace directo: [`QR-Style.dmg`](../../releases/latest/download/QR-Style.dmg) — ábrelo y arrastra **QR Style** a la carpeta Aplicaciones.
 
 La app se firma de forma ad hoc. Si macOS la bloquea la primera vez, haz clic derecho sobre ella y elige **Abrir**, o elimina la cuarentena:
 
