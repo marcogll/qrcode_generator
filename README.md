@@ -17,6 +17,9 @@
 
 <h1 align="center">QR Style | Generador de QR con estilo</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   App nativa para macOS y CLI para crear códigos QR personalizados con formas, ojos, degradados y logo central. El SVG es la única fuente de verdad.
 </p>
